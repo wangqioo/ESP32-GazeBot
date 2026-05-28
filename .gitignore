@@ -1,0 +1,12 @@
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local logs and temp files
+*.log
+tmp/
+temp/
+
+# Do not ignore submodule directories.

@@ -1,0 +1,6 @@
+[submodule "hardware"]
+	path = hardware
+	url = https://github.com/wangqioo/open-deskbot-hardware.git
+[submodule "service"]
+	path = service
+	url = https://github.com/wangqioo/open-deskbot-service.git
